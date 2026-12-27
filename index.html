@@ -313,6 +313,58 @@
       letter-spacing: 0.02em;
     }
 
+    .voice-player {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-top: 0.85rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid var(--rule);
+      font-family: var(--sans);
+    }
+
+    .vp-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 0;
+      background: var(--accent);
+      color: var(--paper);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: background 0.16s ease, transform 0.16s ease;
+    }
+
+    .vp-btn:hover { background: var(--ink); transform: scale(1.04); }
+    .vp-btn svg { width: 13px; height: 13px; fill: currentColor; }
+
+    .vp-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--ink-soft);
+      white-space: nowrap;
+    }
+
+    .vp-seek {
+      flex: 1;
+      min-width: 60px;
+      accent-color: var(--accent);
+      height: 4px;
+      cursor: pointer;
+    }
+
+    .vp-time {
+      font-size: 0.72rem;
+      font-variant-numeric: tabular-nums;
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
     .figure-wide {
       max-width: min(92vw, 880px);
       margin: 2.4rem auto;
@@ -592,7 +644,7 @@
     }
 
     @media print {
-      #progress, .topbar, .hero-cta-row, .archive-actions, dialog { display: none !important; }
+      #progress, .topbar, .hero-cta-row, .archive-actions, .voice-player, dialog { display: none !important; }
       body { background: #fff; color: #000; font-size: 11pt; line-height: 1.55; }
       .chapter { page-break-inside: avoid; }
     }
@@ -651,7 +703,7 @@
         <p>Catherine leaned down close. &ldquo;Look, Grandma,&rdquo; she said. &ldquo;Ben&rsquo;s here with your new great-grandson.&rdquo;</p>
         <p>Shirley opened her eyes.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/shirley-eyes-parker.mp3" data-label="Hear Ben’s Recording" data-dur="0:26">
           <p>&ldquo;Grandma hadn&rsquo;t opened her eyes all day yesterday. And as soon as we got to the hospital, Catherine said, &lsquo;Look, Grandma, Ben&rsquo;s here with your new great grandson and Bianca.&rsquo; And she opened her eyes up. So it was really cool. It was really special.&rdquo;</p>
           <cite>Ben Jones &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
@@ -694,7 +746,7 @@
       <div class="prose">
         <p>Bill&rsquo;s favorite person in those early years was his grandfather, William Rivers Hunt, a locomotive engineer on the New Jersey Central Railroad. At three in the morning, before his train run to Jersey City, Hunt lifted four-year-old Bill up to the kitchen table. When Bill pushed his peas away, his grandfather smiled, balanced a row of peas on the flat of his knife, and ate them. Bill tried a bite off the knife, agreed they were delicious, and loved peas for the rest of his life. Later, Hunt put his hand over Bill&rsquo;s on the iron throttle and let the boy move a real locomotive through the yard.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/grandpa-hunt-machinery.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:29">
           <p>&ldquo;That&rsquo;s your great-great-grandfather. He&rsquo;s a locomotive engineer for the Jersey Central Railroad. I took that picture in about 1939. He liked machinery. I like machinery.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
@@ -748,7 +800,7 @@
         <p class="lead">In 1939, when Bill was twelve, Brooklyn Dodgers manager Leo Durocher tossed out a line over the radio that stuck in American sports lore: &ldquo;Nice guys don&rsquo;t win ball games.&rdquo; Twelve-year-old Bill heard it and made a quiet vow to prove him wrong. He didn&rsquo;t need sharp elbows. He would outwork the room and keep his word.</p>
         <p>At Millburn High School he ran the 100-yard dash in 10.4 seconds, skipped his junior year to squeeze in a year of college before the draft, graduated Cum Laude from The Peddie School in 1944, and walked onto the campus of MIT that July. Six months later, nine days before his eighteenth birthday, he enlisted in the U.S. Navy.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/navy-swab-jockey.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:23">
           <p>&ldquo;I wasn&rsquo;t a pilot. I was just a swab jockey. I was going to radio school. We were getting ready for the invasion of Japan. We didn&rsquo;t know anything about the atomic bomb when I went in the Navy.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 05, January 31, 2023</cite>
         </blockquote>
@@ -814,7 +866,7 @@
         <p>On November 4, 1950, at three o&rsquo;clock in the afternoon, Bill and Shirley were married at St. Mary&rsquo;s Episcopal Church in Scarborough, New York. One hundred twenty-five guests celebrated at Tappan Hill Restaurant before the newlyweds flew off to Bermuda. When they returned, they splurged three extra dollars on a 94-dollar-a-month corner apartment in Tarrytown, painted the living room green and the bedroom red, and threw a party for twenty friends the night before skipping off to New Jersey for the weekend.</p>
         <p>Years later, someone asked Bill why he never kept the mustache he grew as a young man. He didn&rsquo;t hesitate.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/shaved-mustache.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:11">
           <p>&ldquo;Yeah, I shaved it off cuz Grandma wouldn&rsquo;t kiss me.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 07, January 31, 2023</cite>
         </blockquote>
@@ -849,7 +901,7 @@
         <p class="lead">At Norden Labs in White Plains, Bill helped win the radar contract for the Grumman A2F Intruder &mdash; a system so accurate that enemy forces once mistook two Intruder jets for a fleet of B-52 bombers. At home, on a ten-thousand-dollar-a-year salary, he and Shirley built their starter house at 22 Schrade Road in Briarcliff Manor for nineteen thousand dollars. Shirley was out in the yard with a shovel planting shrubs the day before their first child, Cheryl, was born. Ray arrived in 1955; Laura in 1959.</p>
         <p>Bill built a fourteen-foot wooden Sailfish sailboat by hand in the garage at night. He would have stayed out there until dawn if Shirley hadn&rsquo;t marched through the door every weeknight at 1:00 a.m.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/sailfish-six-hours.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:25">
           <p>&ldquo;At 1:00 in the middle of the week, she usually went out to the garage where I was working and say, &lsquo;You got to stop working.&rsquo; And she made me have at least six hours sleep.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
@@ -857,7 +909,7 @@
         <p>Summers belonged to adventure with Tom and Terry Hoffman and two other couples &mdash; eight adults and twelve kids camping together at Cape Cod, Rhode Island, Maine, and Hatchett Island in the middle of Lake George. The first night on the island, Bill forced himself to dig drainage trenches around their tent right before dark. Hours later a violent thunderstorm sank the outboard boat and tore the launch&rsquo;s anchor into the rocks, while their tent stayed bone dry.</p>
         <p>Later, on a trip to Italy, Bill climbed all the way to the unguarded top edge of the Leaning Tower of Pisa, leaned out over nothing, and aimed his camera straight down to snap a photograph of Shirley standing on the grass below.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/leaning-tower-pisa.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:20">
           <p>&ldquo;I was up there and Shirley was on the ground and I was standing on the edge of the Leaning Tower with nothing between me and the ground below and I was taking a picture of Shirley.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 04, January 31, 2023</cite>
         </blockquote>
@@ -899,14 +951,14 @@
       <div class="prose">
         <p class="lead">Most careers wind down at fifty. Bill moved to Fullerton, California to run Arnold Engineering, rebuilt a newly acquired plating plant after a weekend fire, stood up for his people, and then walked away at age fifty to enroll in law school. It had been his secret wish since he was young. On December 21, 1980, at age fifty-three, he earned his Juris Doctor from Western State University College of Law, became a licensed investment broker, retired early to manage family investments, and served as president of four different civic organizations in Fullerton.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/dream-lawyer.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:11">
           <p>&ldquo;I wanted to be a lawyer. That was my dream. That was my goal, was to be a lawyer.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
 
         <p>Yet if you asked what mattered most in the California decades, it wasn&rsquo;t diplomas or club presidencies. It was flying to Texas for graduations and weddings, and taking the grandkids to Baskin-Robbins whenever Cheryl&rsquo;s nine kids or Ray&rsquo;s two kids came to visit. Someone at The Covington tried to bait him once about who his favorite grandchild was. Bill didn&rsquo;t blink.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/nine-favorite-grandkids.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:09">
           <p>&ldquo;No, I have nine favorite grandchildren.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 01 (counting Cheryl&rsquo;s nine, alongside Ray&rsquo;s two)</cite>
         </blockquote>
@@ -932,7 +984,7 @@
       <div class="prose">
         <p class="lead">In December 2022, Bill sent one last Christmas update from The Covington: ninety-five years old, seventy-two years married, three children, eleven grandchildren, twenty great-grandchildren, and two more on the way. One month later, Shirley woke up long enough to meet baby Parker Levi, and then quietly slipped away. On March 2, 2023, Captain Roman Sugden of the Neptune Society carried her ashes out past Newport Beach to 33&deg; 32&prime; 70&Prime; N, 117&deg; 54&prime; 50&Prime; W, and committed her to the Pacific.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/shirley-over-the-hill.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:50">
           <p>&ldquo;She was doing great, then all of a sudden she just went up over the hill and just in a few days passed away. I&rsquo;m sorry that Grandma isn&rsquo;t here to regale you with her stories. But I have enough to last me and maybe to share with you.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 09, February 1, 2023</cite>
         </blockquote>
@@ -940,14 +992,14 @@
         <p>Bill outlived his bride by six months. On Saturday night, August 5, 2023, Cheryl prayed over her father as he rested peacefully. By Sunday afternoon, August 6, the room was filled with the family he and Shirley had built. Before he slipped into silence, Rachel told him a story &mdash; and the very last audible sound Bill Kincaid ever made in this world was a laugh.</p>
         <p>Minutes later, inside that quiet room, Ben raised his Apple Watch and whispered the final timestamp into a voice memo.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/aug-6-2023-444pm.mp3" data-label="Hear Ben’s Watch Memo" data-dur="0:18">
           <p>&ldquo;Grandpa passed at 4:38. He stopped breathing for a little bit, then made his last breath about 4:44, with everybody in the room around him who loves him.&rdquo;</p>
           <cite>Ben Jones &bull; Apple Watch Voice Memo, August 6, 2023</cite>
         </blockquote>
 
         <p>The next evening, cousin Katherine and Uncle Ray found Grandpa&rsquo;s wedding ring. Back in January, before Ben had packed up the hard drives to fly home to Texas, Bill had looked around at the generation he and Shirley launched and left them one final verdict.</p>
 
-        <blockquote class="voice-quote">
+        <blockquote class="voice-quote" data-audio="audio/youve-all-done-well.mp3" data-label="Hear Grandpa’s Voice" data-dur="0:10">
           <p>&ldquo;You&rsquo;ve all done very well. Much better than I ever anticipated you would do.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 09, February 1, 2023</cite>
         </blockquote>
@@ -1111,6 +1163,103 @@
     document.getElementById('toc-close').addEventListener('click', () => tocDialog.close());
     tocDialog.querySelectorAll('a').forEach((link) => {
       link.addEventListener('click', () => tocDialog.close());
+    });
+
+    // Quiet inline editorial audio players for voice quotes
+    const PLAY_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 2.8v10.4L13 8z"/></svg>';
+    const PAUSE_SVG = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3.5 2.5h3v11h-3zm6 0h3v11h-3z"/></svg>';
+    const fmtTime = (sec) => {
+      const s = Math.floor(sec || 0);
+      return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+    };
+
+    const allAudios = [];
+    document.querySelectorAll('blockquote.voice-quote[data-audio]').forEach((quote) => {
+      const src = quote.dataset.audio;
+      const labelText = quote.dataset.label || 'Hear Voice';
+      const fallbackDur = quote.dataset.dur || '0:00';
+
+      const bar = document.createElement('div');
+      bar.className = 'voice-player';
+
+      const btn = document.createElement('button');
+      btn.type = 'button';
+      btn.className = 'vp-btn';
+      btn.setAttribute('aria-label', labelText);
+      btn.setAttribute('aria-pressed', 'false');
+      btn.innerHTML = PLAY_SVG;
+
+      const lbl = document.createElement('span');
+      lbl.className = 'vp-label';
+      lbl.textContent = labelText;
+
+      const seek = document.createElement('input');
+      seek.type = 'range';
+      seek.className = 'vp-seek';
+      seek.min = '0';
+      seek.max = '100';
+      seek.value = '0';
+      seek.setAttribute('aria-label', `${labelText} progress`);
+
+      const time = document.createElement('span');
+      time.className = 'vp-time';
+      time.textContent = `0:00 / ${fallbackDur}`;
+
+      const audio = document.createElement('audio');
+      audio.preload = 'none';
+      audio.src = src;
+      allAudios.push({ audio, btn, seek, time, fallbackDur });
+
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          allAudios.forEach((other) => {
+            if (other.audio !== audio && !other.audio.paused) {
+              other.audio.pause();
+            }
+          });
+          audio.play();
+        } else {
+          audio.pause();
+        }
+      });
+
+      audio.addEventListener('play', () => {
+        btn.innerHTML = PAUSE_SVG;
+        btn.setAttribute('aria-pressed', 'true');
+      });
+
+      audio.addEventListener('pause', () => {
+        btn.innerHTML = PLAY_SVG;
+        btn.setAttribute('aria-pressed', 'false');
+      });
+
+      audio.addEventListener('loadedmetadata', () => {
+        time.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(audio.duration)}`;
+      });
+
+      audio.addEventListener('timeupdate', () => {
+        const dur = audio.duration || 0;
+        if (dur > 0) {
+          seek.value = String((audio.currentTime / dur) * 100);
+          time.textContent = `${fmtTime(audio.currentTime)} / ${fmtTime(dur)}`;
+        }
+      });
+
+      audio.addEventListener('ended', () => {
+        btn.innerHTML = PLAY_SVG;
+        btn.setAttribute('aria-pressed', 'false');
+        seek.value = '0';
+        time.textContent = `0:00 / ${audio.duration ? fmtTime(audio.duration) : fallbackDur}`;
+      });
+
+      seek.addEventListener('input', () => {
+        if (audio.duration) {
+          audio.currentTime = (Number(seek.value) / 100) * audio.duration;
+        }
+      });
+
+      bar.append(btn, lbl, seek, time, audio);
+      quote.appendChild(bar);
     });
   </script>
 </body>
