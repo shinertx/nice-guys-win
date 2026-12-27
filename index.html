@@ -16,7 +16,6 @@
       --ink-soft: #3D3833;
       --ink-muted: #6B645C;
       --accent: #9A5B32;
-      --accent-soft: #EDE2D5;
       --rule: #E3DCD0;
       --serif: 'Newsreader', Georgia, 'Times New Roman', serif;
       --sans: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -41,7 +40,6 @@
       color: var(--ink);
     }
 
-    /* Reading Progress Bar (scroll-driven + JS fallback) */
     #progress {
       position: fixed;
       left: 0;
@@ -68,7 +66,6 @@
       }
     }
 
-    /* Minimal Top Bar */
     .topbar {
       position: sticky;
       top: 0;
@@ -120,7 +117,6 @@
       background: var(--paper-warm);
     }
 
-    /* Hero / Book Cover */
     .hero {
       max-width: 960px;
       margin: 0 auto;
@@ -237,10 +233,7 @@
       background: var(--paper-warm);
     }
 
-    /* Editorial Story Flow */
-    main {
-      padding-bottom: 4rem;
-    }
+    main { padding-bottom: 4rem; }
 
     .chapter {
       padding: clamp(2.8rem, 6vw, 4.5rem) 1.25rem 0;
@@ -282,9 +275,7 @@
       margin: 0;
     }
 
-    .prose p {
-      margin: 0 0 1.35rem;
-    }
+    .prose p { margin: 0 0 1.35rem; }
 
     .prose p.lead::first-letter {
       float: left;
@@ -296,7 +287,6 @@
       font-weight: 500;
     }
 
-    /* Voice Memo Pull-Quotes */
     .voice-quote {
       max-width: 58ch;
       margin: 2.2rem auto;
@@ -323,7 +313,6 @@
       letter-spacing: 0.02em;
     }
 
-    /* Archival Figures */
     .figure-wide {
       max-width: min(92vw, 880px);
       margin: 2.4rem auto;
@@ -337,9 +326,7 @@
       gap: 1.25rem;
     }
 
-    .figure-card {
-      margin: 0;
-    }
+    .figure-card { margin: 0; }
 
     .figure-card img, .figure-wide img {
       width: 100%;
@@ -366,7 +353,6 @@
       margin: 3.5rem auto 0;
     }
 
-    /* Epilogue Poem */
     .poem-box {
       max-width: 52ch;
       margin: 2.5rem auto;
@@ -390,7 +376,6 @@
       line-height: 1.72;
     }
 
-    /* Family Archive Section (#family-videos preserved) */
     .media-archive {
       max-width: 820px;
       margin: 4rem auto 0;
@@ -489,7 +474,6 @@
       line-height: 1.6;
     }
 
-    /* Native Lightbox & Chapter Drawer Dialogs */
     dialog {
       border: 0;
       padding: 0;
@@ -580,9 +564,7 @@
       padding: 0;
     }
 
-    .toc-list li + li {
-      border-top: 1px solid var(--rule);
-    }
+    .toc-list li + li { border-top: 1px solid var(--rule); }
 
     .toc-list a {
       display: block;
@@ -605,9 +587,7 @@
     .toc-list a:hover { color: var(--accent); }
 
     @media (max-width: 680px) {
-      .hero-portraits, .figure-grid {
-        grid-template-columns: 1fr;
-      }
+      .hero-portraits, .figure-grid { grid-template-columns: 1fr; }
       .topbar-link.hide-mobile { display: none; }
     }
 
@@ -633,7 +613,7 @@
   <section class="hero" id="top">
     <p class="eyebrow">A Family Biography &bull; 1927 &ndash; 2023</p>
     <h1>Nice Guys Win</h1>
-    <p class="hero-deck">The seventy-two-year love story of William Rabourn Kincaid and Shirley Mae Crews, told from their own letters, birth certificates, home movies, and six hours of final afternoons in California.</p>
+    <p class="hero-deck">The seventy-two-year love story of William Rabourn Kincaid and Shirley Mae Crews, told from their own letters, birth certificates, home movies, six hours of final afternoons in California, and the last whisper in the room.</p>
 
     <div class="hero-portraits">
       <figure class="hero-portrait">
@@ -645,8 +625,8 @@
       <figure class="hero-portrait">
         <img src="images/bill-2020.jpg" width="1400" height="933" fetchpriority="high"
              alt="William Rabourn Bill Kincaid portrait in 2020"
-             data-caption="William Rabourn 'Bill' Kincaid — born February 3, 1927 in Somerville, New Jersey.">
-        <figcaption><strong>William R. &ldquo;Bill&rdquo; Kincaid</strong> (b. 1927) &bull; Navy, MIT, UChicago, Law School at 53</figcaption>
+             data-caption="William Rabourn 'Bill' Kincaid — born February 3, 1927 in Somerville, New Jersey; passed peacefully August 6, 2023.">
+        <figcaption><strong>William R. &ldquo;Bill&rdquo; Kincaid</strong> (1927&ndash;2023) &bull; Navy, MIT, UChicago, Law School at 53</figcaption>
       </figure>
     </div>
 
@@ -654,7 +634,7 @@
       <a class="btn-primary" href="#prologue">Begin Reading</a>
       <a class="btn-ghost" href="#family-videos">Watch Home Movies &amp; Voice Memos</a>
     </div>
-    <p class="hero-meta">Primary sources: Bill&rsquo;s 2021 autobiography, 1927&ndash;1950 vital records, &amp; Jan&ndash;Feb 2023 Covington voice memos.</p>
+    <p class="hero-meta">Primary sources: Bill&rsquo;s 2021 autobiography, 1927&ndash;1950 vital records, Jan&ndash;Feb 2023 Covington voice memos, &amp; Aug 6, 2023 family recordings.</p>
   </section>
 
   <main>
@@ -687,13 +667,13 @@
     <article class="chapter" id="ch1">
       <header class="chapter-head">
         <p class="chapter-kicker">Chapter One &bull; 1927 &ndash; 1943</p>
-        <h2>Two Kids, Two Coasts</h2>
+        <h2>Peas on a Knife &amp; Two Coasts</h2>
         <p class="chapter-sub">Biloxi, Mississippi &amp; Short Hills, New Jersey</p>
       </header>
       <div class="prose">
-        <p class="lead">They arrived twelve days apart in the winter of 1927, a thousand miles from each other, in an America that still ran on steam locomotives and front-porch radio.</p>
-        <p>At 12:15 in the afternoon on January 22, 1927, Shirley Mae Crews was born at 427 East Howard Avenue in Biloxi, Mississippi. Her father, Duane Crews, was an Illinois carpenter foreman; her mother, Agatha Federico, was twenty-five and born in New Orleans. Before long, the Crews family moved north to Tarrytown, New York, on the Hudson River.</p>
-        <p>Twelve days later, on February 3, 1927, William Rabourn Kincaid was born in his maternal grandmother&rsquo;s house in Somerville, New Jersey. His father, Enoch, was an Indiana finance executive at Beneficial Corporation. His mother, Pearl Hunt, came from New Jersey railroad stock.</p>
+        <p class="lead">They arrived twelve days apart in the winter of 1927, a thousand miles from each other, in an America that still ran on steam locomotives, ice wagons, and front-porch radio.</p>
+        <p>At 12:15 in the afternoon on January 22, 1927, Shirley Mae Crews was born at 427 East Howard Avenue in Biloxi, Mississippi. Her father, Duane Crews, was an Illinois carpenter foreman; her mother, Agatha Federico, was twenty-five and born in New Orleans. Before long, the Crews family moved north to 10 Tappan Landing Road in Tarrytown, New York, on the Hudson River.</p>
+        <p>Twelve days later, on February 3, 1927, William Rabourn Kincaid was born in his maternal grandmother&rsquo;s house in Somerville, New Jersey. His father, Enoch, was an Indiana finance executive at Beneficial Corporation. His mother, Pearl Hunt, came from New Jersey railroad stock. Just after Bill turned six, his sister Becky was born.</p>
       </div>
 
       <div class="figure-grid">
@@ -712,7 +692,7 @@
       </div>
 
       <div class="prose">
-        <p>Bill&rsquo;s favorite person in those early years was his grandfather, William Rivers Hunt, a locomotive engineer on the New Jersey Central Railroad. At three in the morning, before his shift, Hunt would lift young Bill up to the kitchen table and feed him peas right off the flat of his knife. He let the boy climb onto the cow-catcher of his iron engine. Nearly eighty-five years later, Bill still smiled when he looked at the 1939 photograph he took of him.</p>
+        <p>Bill&rsquo;s favorite person in those early years was his grandfather, William Rivers Hunt, a locomotive engineer on the New Jersey Central Railroad. At three in the morning, before his train run to Jersey City, Hunt lifted four-year-old Bill up to the kitchen table. When Bill pushed his peas away, his grandfather smiled, balanced a row of peas on the flat of his knife, and ate them. Bill tried a bite off the knife, agreed they were delicious, and loved peas for the rest of his life. Later, Hunt put his hand over Bill&rsquo;s on the iron throttle and let the boy move a real locomotive through the yard.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;That&rsquo;s your great-great-grandfather. He&rsquo;s a locomotive engineer for the Jersey Central Railroad. I took that picture in about 1939. He liked machinery. I like machinery.&rdquo;</p>
@@ -736,7 +716,7 @@
       </div>
 
       <div class="prose">
-        <p>Bill&rsquo;s father, Enoch, loved two new inventions: color film and the open road. Around 1933 he bought an 8mm movie camera and began filming summers at Lake Mohawk, New Jersey, and a grand 1940 family train trip out West to the Grand Canyon, Catalina Island, San Francisco, and Mount Hood. Those same reels survived in a box for ninety years &mdash; until Bill and Ben watched them together in 2023.</p>
+        <p>Summers belonged to Lake Mohawk, New Jersey, where Bill swam, rowed, and sat thirty feet from a massive oak tree the night lightning split the sky &mdash; a tree still standing fifty years later. Back in Short Hills, he spent Saturday mornings in Tom Kinley&rsquo;s basement machine workshop and his father&rsquo;s friend&rsquo;s stamping shop, falling in love with machine tools. Meanwhile, Enoch Kincaid bought an 8mm movie camera in 1933 and filmed a grand 1940 family train trip out West to the Grand Canyon, Catalina Island, San Francisco, and Mount Hood. Those same reels survived in a box for ninety years until Bill and Ben watched them together in 2023.</p>
       </div>
 
       <div class="figure-grid">
@@ -749,7 +729,7 @@
         <figure class="figure-card">
           <img src="images/hampton-porch-1939.jpg" width="1400" height="1277" loading="lazy" decoding="async"
                alt="1939-1940 Hampton NJ porch reunion"
-               data-caption="Four-generation porch reunion in Hampton, NJ (~1939–1940) with Great-Grandmother Jennie, Pearl Hunt Kincaid, Bill, and young Becky.">
+               data-caption="Four-generation porch reunion in Hampton, NJ (~1939–1940) with Great-Grandmother Jennie (born 1858 while Lincoln was alive), Pearl Hunt Kincaid, Bill, and young Becky.">
           <figcaption>Four generations on the Hampton, NJ porch, c. 1939.</figcaption>
         </figure>
       </div>
@@ -765,15 +745,16 @@
         <p class="chapter-sub">Short Hills, the U.S. Navy &amp; MIT</p>
       </header>
       <div class="prose">
-        <p class="lead">In 1939, when Bill was twelve, Brooklyn Dodgers manager Leo Durocher tossed out a line that stuck in American sports lore: &ldquo;Nice guys finish last.&rdquo; Twelve-year-old Bill heard it and made a quiet vow to prove him wrong. He didn&rsquo;t need sharp elbows. He would outwork the room and keep his word.</p>
-        <p>He ran the 100-yard dash in 10.4 seconds at Millburn High School, skipped his junior year, graduated Cum Laude from The Peddie School in 1944, and walked onto the campus of MIT that July. Six months later, nine days before his eighteenth birthday, he enlisted in the U.S. Navy.</p>
+        <p class="lead">In 1939, when Bill was twelve, Brooklyn Dodgers manager Leo Durocher tossed out a line over the radio that stuck in American sports lore: &ldquo;Nice guys don&rsquo;t win ball games.&rdquo; Twelve-year-old Bill heard it and made a quiet vow to prove him wrong. He didn&rsquo;t need sharp elbows. He would outwork the room and keep his word.</p>
+        <p>At Millburn High School he ran the 100-yard dash in 10.4 seconds, skipped his junior year to squeeze in a year of college before the draft, graduated Cum Laude from The Peddie School in 1944, and walked onto the campus of MIT that July. Six months later, nine days before his eighteenth birthday, he enlisted in the U.S. Navy.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;I wasn&rsquo;t a pilot. I was just a swab jockey. I was going to radio school. We were getting ready for the invasion of Japan. We didn&rsquo;t know anything about the atomic bomb when I went in the Navy.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 05, January 31, 2023</cite>
         </blockquote>
 
-        <p>After radio school at Great Lakes, Chicago, and the Del Monte Hotel in California, Bill reported aboard the troop transport <em>USS McCracken</em> (APA-198) at Mare Island. When his honorable discharge came on July 19, 1946, he went straight back to MIT, joined Theta Chi, roomed with lifelong friend Bruce Kline, and walked across the frozen Charles River in a bathrobe on winter mornings for fraternity breakfast. On June 10, 1949, he walked out with a Bachelor of Science in Mechanical Engineering.</p>
+        <p>After boot camp at Great Lakes, bunking three-high in a Chicago high school gym on VE Day, and waiting out VJ Day by the pool at the Del Monte Hotel in California, Bill finished radio school on Treasure Island and reported aboard the troop transport <em>USS McCracken</em> (APA-198). Even on Shore Patrol in Stockton &mdash; &ldquo;an imposing figure at 5&rsquo;7&Prime; and 140 pounds&rdquo; &mdash; he kept his humor intact.</p>
+        <p>Discharged on July 19, 1946, he returned straight to MIT, joined Theta Chi, roomed for three years with lifelong friend Bruce Kline, and delighted in walking half a mile across the frozen Massachusetts Avenue Bridge in his bathrobe on winter mornings for fraternity breakfast.</p>
       </div>
 
       <div class="figure-grid">
@@ -809,7 +790,7 @@
         <p class="chapter-sub">Tarrytown, Scarborough &amp; Bermuda</p>
       </header>
       <div class="prose">
-        <p class="lead">Out of MIT, Bill took a job at Chevrolet&rsquo;s Fisher Body plant in North Tarrytown, New York. One evening, a Harvard-educated colleague named Tom Hoffman dragged the shy twenty-two-year-old engineer to a Tarrytown living room for a game of bridge. Tom wanted Bill to meet a sharp University of Pennsylvania graduate who was working in Manhattan as an assistant space buyer at Compton Advertising.</p>
+        <p class="lead">Out of MIT, Bill took a job inspecting car bodies at Chevrolet&rsquo;s Fisher Body plant in North Tarrytown, New York. One evening, a Harvard-educated foreman named Tom Hoffman dragged the shy twenty-two-year-old engineer to a Tarrytown living room for a game of bridge. Tom&rsquo;s wife, Terry, wanted Bill to meet a sharp University of Pennsylvania graduate who was working in Manhattan as an assistant space buyer at Compton Advertising.</p>
         <p>There was just one problem: Shirley Crews was sick in bed that night.</p>
         <p>Bill played bridge anyway, went home, and came back a week or two later when she was well. That second night changed everything. Shirley had dark hair, quick wit, Alpha Xi Delta poise, and parents &mdash; Duane and Agatha Crews &mdash; who welcomed Bill right into 10 Tappan Landing Road.</p>
       </div>
@@ -830,7 +811,7 @@
       </div>
 
       <div class="prose">
-        <p>On November 4, 1950, at three o&rsquo;clock in the afternoon, Bill and Shirley were married at St. Mary&rsquo;s Episcopal Church in Scarborough, New York. One hundred twenty-five guests celebrated at Tappan Hill Restaurant before the newlyweds flew off to Bermuda. When they returned, they moved into a 94-dollar-a-month apartment in Tarrytown, painted the living room green and the bedroom red, and threw a party for twenty friends the night before moving out.</p>
+        <p>On November 4, 1950, at three o&rsquo;clock in the afternoon, Bill and Shirley were married at St. Mary&rsquo;s Episcopal Church in Scarborough, New York. One hundred twenty-five guests celebrated at Tappan Hill Restaurant before the newlyweds flew off to Bermuda. When they returned, they splurged three extra dollars on a 94-dollar-a-month corner apartment in Tarrytown, painted the living room green and the bedroom red, and threw a party for twenty friends the night before skipping off to New Jersey for the weekend.</p>
         <p>Years later, someone asked Bill why he never kept the mustache he grew as a young man. He didn&rsquo;t hesitate.</p>
 
         <blockquote class="voice-quote">
@@ -865,7 +846,7 @@
         <p class="chapter-sub">Briarcliff Manor, Westport &amp; Lake George</p>
       </header>
       <div class="prose">
-        <p class="lead">At Norden Labs in White Plains, Bill helped win the radar contract for the Grumman A2F Intruder. At home, on a ten-thousand-dollar-a-year salary, he and Shirley built their starter house at 22 Schrade Road in Briarcliff Manor for nineteen thousand dollars. Shirley was out in the yard with a shovel planting shrubs the day before their first child, Cheryl, was born. Ray arrived in 1955; Laura in 1959.</p>
+        <p class="lead">At Norden Labs in White Plains, Bill helped win the radar contract for the Grumman A2F Intruder &mdash; a system so accurate that enemy forces once mistook two Intruder jets for a fleet of B-52 bombers. At home, on a ten-thousand-dollar-a-year salary, he and Shirley built their starter house at 22 Schrade Road in Briarcliff Manor for nineteen thousand dollars. Shirley was out in the yard with a shovel planting shrubs the day before their first child, Cheryl, was born. Ray arrived in 1955; Laura in 1959.</p>
         <p>Bill built a fourteen-foot wooden Sailfish sailboat by hand in the garage at night. He would have stayed out there until dawn if Shirley hadn&rsquo;t marched through the door every weeknight at 1:00 a.m.</p>
 
         <blockquote class="voice-quote">
@@ -873,7 +854,8 @@
           <cite>Bill Kincaid &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
 
-        <p>Summers belonged to adventure. Four couples &mdash; eight adults and twelve kids &mdash; rented an entire island in Lake George, surviving a sudden squall that sank the outboard boat. Later, on a trip to Italy, Bill climbed all the way to the unguarded top edge of the Leaning Tower of Pisa, leaned out over nothing, and aimed his camera straight down to snap a photograph of Shirley standing on the grass below.</p>
+        <p>Summers belonged to adventure with Tom and Terry Hoffman and two other couples &mdash; eight adults and twelve kids camping together at Cape Cod, Rhode Island, Maine, and Hatchett Island in the middle of Lake George. The first night on the island, Bill forced himself to dig drainage trenches around their tent right before dark. Hours later a violent thunderstorm sank the outboard boat and tore the launch&rsquo;s anchor into the rocks, while their tent stayed bone dry.</p>
+        <p>Later, on a trip to Italy, Bill climbed all the way to the unguarded top edge of the Leaning Tower of Pisa, leaned out over nothing, and aimed his camera straight down to snap a photograph of Shirley standing on the grass below.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;I was up there and Shirley was on the ground and I was standing on the edge of the Leaning Tower with nothing between me and the ground below and I was taking a picture of Shirley.&rdquo;</p>
@@ -892,8 +874,9 @@
         <p class="chapter-sub">Illinois, UChicago MBA &amp; Cold War Negotiations</p>
       </header>
       <div class="prose">
-        <p class="lead">When Ingersoll Milling Machine Company recruited Bill to Rockford, Illinois, the family arrived in mid-winter to a house stripped down to studs, sleeping in sleeping bags below zero. Shirley did what she always did: made a home fast, lifeguarded the neighborhood pool, and turned summer afternoons into swimming lessons for half the block. While working full time, Bill drove back and forth to Chicago, tossing twenty-five pennies into highway toll baskets on his way to an Executive MBA from the University of Chicago in 1970.</p>
-        <p>Then came the Cold War assignment. Between 1971 and 1973, Bill flew to Paris ten times to negotiate a twenty-million-dollar manufacturing contract for the Soviet Kama River truck plant. When the Soviet chief engineer pushed across one impossible demand too many, the famously mild-mannered engineer from Short Hills slammed his fist down and shouted &ldquo;NO!!!&rdquo; across the table. They signed the deal &mdash; and months later, Bill and Shirley warmly hosted those same visiting Soviet inspectors in their Rockford living room.</p>
+        <p class="lead">When Ingersoll Milling Machine Company recruited Bill to Rockford, Illinois, the family arrived in mid-winter to a house stripped down to bare studs, sleeping in sleeping bags below zero with only plastic sheeting over an outside door. Shirley did what she always did: turned the backyard pool into the neighborhood swim school as summer lifeguard. Meanwhile, Bill drove back and forth to Chicago with four other executives, tossing twenty-five pennies into highway toll baskets at thirty miles an hour on his way to an Executive MBA from the University of Chicago in 1970.</p>
+        <p>Then came the Cold War assignment. Between 1971 and 1973, Bill flew to Paris ten times &mdash; spending five months there in all &mdash; to administer a twenty-million-dollar contract for a quarter-mile-long line of machinery for the Soviet Kama River truck plant. When the president of a rival Swedish toolmaker cornered him on a Paris sidewalk after dinner, Bill realized someone was tracking him. Days later, inside V.O. Avtopromimport&rsquo;s offices, the Soviet chief engineer walked in and tried to tear up the tooling terms.</p>
+        <p>The famously mild-mannered engineer from Short Hills leapt to his feet, slammed his hand on the table, and shouted &ldquo;NO!!!&rdquo; across the room. Everyone froze. The chief engineer stood up and walked out without a word. The contract held, the machinery shipped on schedule, and months later Bill and Shirley warmly hosted five visiting Soviet inspectors in their Rockford living room.</p>
       </div>
 
       <figure class="figure-wide">
@@ -914,14 +897,14 @@
         <p class="chapter-sub">Fullerton, California &amp; Eleven Grandchildren</p>
       </header>
       <div class="prose">
-        <p class="lead">Most careers wind down at fifty. Bill moved to Fullerton, California to run Arnold Engineering, walked away at fifty, and enrolled in law school. It had been his secret wish since he was young. On December 21, 1980, at age fifty-three, he earned his Juris Doctor from Western State University College of Law, became an investment broker, retired early to manage family investments, and served as president of four different civic organizations in Fullerton.</p>
+        <p class="lead">Most careers wind down at fifty. Bill moved to Fullerton, California to run Arnold Engineering, rebuilt a newly acquired plating plant after a weekend fire, stood up for his people, and then walked away at age fifty to enroll in law school. It had been his secret wish since he was young. On December 21, 1980, at age fifty-three, he earned his Juris Doctor from Western State University College of Law, became a licensed investment broker, retired early to manage family investments, and served as president of four different civic organizations in Fullerton.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;I wanted to be a lawyer. That was my dream. That was my goal, was to be a lawyer.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 01, January 27, 2023</cite>
         </blockquote>
 
-        <p>Yet if you asked what mattered most in the California decades, it wasn&rsquo;t diplomas. It was Texas graduations, weddings, and Baskin-Robbins runs whenever Cheryl&rsquo;s nine kids or Ray&rsquo;s two kids flew out to visit. Someone in the room at The Covington tried to bait him once about who his favorite grandchild was. Bill didn&rsquo;t blink.</p>
+        <p>Yet if you asked what mattered most in the California decades, it wasn&rsquo;t diplomas or club presidencies. It was flying to Texas for graduations and weddings, and taking the grandkids to Baskin-Robbins whenever Cheryl&rsquo;s nine kids or Ray&rsquo;s two kids came to visit. Someone at The Covington tried to bait him once about who his favorite grandchild was. Bill didn&rsquo;t blink.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;No, I have nine favorite grandchildren.&rdquo;</p>
@@ -942,19 +925,27 @@
     <!-- CHAPTER 7 -->
     <article class="chapter" id="ch7">
       <header class="chapter-head">
-        <p class="chapter-kicker">Chapter Seven &bull; 2021 &ndash; 2023</p>
-        <h2>Seventy-Two Years &amp; The Waves Off Newport Beach</h2>
-        <p class="chapter-sub">A Blessing From The Covington</p>
+        <p class="chapter-kicker">Chapter Seven &bull; 2021 &ndash; August 6, 2023</p>
+        <h2>Seventy-Two Years &amp; The Last Breath at 4:44</h2>
+        <p class="chapter-sub">Newport Beach &amp; Reunion</p>
       </header>
       <div class="prose">
-        <p class="lead">In December 2022, Bill sent one last Christmas update from The Covington: ninety-five years old, seventy-two years married, three children, eleven grandchildren, twenty great-grandchildren, and two more on the way. One month later, Shirley woke up long enough to meet baby Parker Levi, and then quietly slipped away.</p>
+        <p class="lead">In December 2022, Bill sent one last Christmas update from The Covington: ninety-five years old, seventy-two years married, three children, eleven grandchildren, twenty great-grandchildren, and two more on the way. One month later, Shirley woke up long enough to meet baby Parker Levi, and then quietly slipped away. On March 2, 2023, Captain Roman Sugden of the Neptune Society carried her ashes out past Newport Beach to 33&deg; 32&prime; 70&Prime; N, 117&deg; 54&prime; 50&Prime; W, and committed her to the Pacific.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;She was doing great, then all of a sudden she just went up over the hill and just in a few days passed away. I&rsquo;m sorry that Grandma isn&rsquo;t here to regale you with her stories. But I have enough to last me and maybe to share with you.&rdquo;</p>
           <cite>Bill Kincaid &bull; Voice Memo 09, February 1, 2023</cite>
         </blockquote>
 
-        <p>On March 2, 2023, Captain Roman Sugden of the Neptune Society carried Shirley&rsquo;s ashes out past Newport Beach to 33&deg; 32&prime; 70&Prime; N, 117&deg; 54&prime; 50&Prime; W, and committed her to the Pacific. Back at The Covington, before Ben packed up the hard drives and flew back to Texas, Bill looked around at the generation he and Shirley had launched.</p>
+        <p>Bill outlived his bride by six months. On Saturday night, August 5, 2023, Cheryl prayed over her father as he rested peacefully. By Sunday afternoon, August 6, the room was filled with the family he and Shirley had built. Before he slipped into silence, Rachel told him a story &mdash; and the very last audible sound Bill Kincaid ever made in this world was a laugh.</p>
+        <p>Minutes later, inside that quiet room, Ben raised his Apple Watch and whispered the final timestamp into a voice memo.</p>
+
+        <blockquote class="voice-quote">
+          <p>&ldquo;Grandpa passed at 4:38. He stopped breathing for a little bit, then made his last breath about 4:44, with everybody in the room around him who loves him.&rdquo;</p>
+          <cite>Ben Jones &bull; Apple Watch Voice Memo, August 6, 2023</cite>
+        </blockquote>
+
+        <p>The next evening, cousin Katherine and Uncle Ray found Grandpa&rsquo;s wedding ring. Back in January, before Ben had packed up the hard drives to fly home to Texas, Bill had looked around at the generation he and Shirley launched and left them one final verdict.</p>
 
         <blockquote class="voice-quote">
           <p>&ldquo;You&rsquo;ve all done very well. Much better than I ever anticipated you would do.&rdquo;</p>
@@ -1036,11 +1027,10 @@
     </section>
 
     <footer class="site-footer">
-      <p>Compiled with love for the Kincaid &amp; Jones family from William R. Kincaid&rsquo;s December 2021 autobiography, primary 1927&ndash;2023 records, and the January&ndash;February 2023 California recordings.</p>
+      <p>Compiled with love for the Kincaid &amp; Jones family from William R. Kincaid&rsquo;s December 2021 autobiography, primary 1927&ndash;2023 records, and the January&ndash;August 2023 California recordings.</p>
     </footer>
   </main>
 
-  <!-- Native Photo Lightbox Dialog -->
   <dialog id="lightbox" closedby="any" aria-labelledby="lb-caption">
     <div class="lb-frame">
       <img id="lb-img" src="" alt="">
@@ -1051,7 +1041,6 @@
     </div>
   </dialog>
 
-  <!-- Native Chapters Drawer Dialog -->
   <dialog id="toc-dialog" closedby="any" aria-labelledby="toc-title">
     <div class="toc-panel">
       <div class="toc-header">
@@ -1060,20 +1049,19 @@
       </div>
       <ul class="toc-list">
         <li><a href="#prologue"><span>Prologue</span>Tomato Soup, Pecan Praline &amp; One Last Look</a></li>
-        <li><a href="#ch1"><span>Chapter 1 &bull; 1927&ndash;1943</span>Two Kids, Two Coasts</a></li>
+        <li><a href="#ch1"><span>Chapter 1 &bull; 1927&ndash;1943</span>Peas on a Knife &amp; Two Coasts</a></li>
         <li><a href="#ch2"><span>Chapter 2 &bull; 1939&ndash;1949</span>Nice Guys Can Win</a></li>
         <li><a href="#ch3"><span>Chapter 3 &bull; 1949&ndash;1951</span>The Bridge Game That Almost Didn&rsquo;t Happen</a></li>
         <li><a href="#ch4"><span>Chapter 4 &bull; 1951&ndash;1966</span>22 Schrade Road, The Sailfish &amp; Pisa</a></li>
         <li><a href="#ch5"><span>Chapter 5 &bull; Late 1960s&ndash;1974</span>Sub-Zero Rockford &amp; Screaming &ldquo;NO!!!&rdquo; in Paris</a></li>
         <li><a href="#ch6"><span>Chapter 6 &bull; 1975&ndash;2020</span>Law School at Fifty</a></li>
-        <li><a href="#ch7"><span>Chapter 7 &bull; 2021&ndash;2023</span>Seventy-Two Years &amp; The Waves Off Newport Beach</a></li>
+        <li><a href="#ch7"><span>Chapter 7 &bull; 2021&ndash;Aug 6, 2023</span>Seventy-Two Years &amp; The Last Breath at 4:44</a></li>
         <li><a href="#family-videos"><span>Archive</span>Home Movies, Voice Memos &amp; PDF</a></li>
       </ul>
     </div>
   </dialog>
 
   <script>
-    // Scroll-driven reading progress fallback for browsers without animation-timeline: scroll()
     if (!CSS.supports('animation-timeline', 'scroll()')) {
       const progress = document.querySelector('#progress');
       const update = () => {
@@ -1085,7 +1073,6 @@
       update();
     }
 
-    // Light-dismiss fallback for browsers without <dialog closedby="any"> (e.g. Safari)
     function attachLightDismissFallback(dialog) {
       if (!('closedBy' in HTMLDialogElement.prototype)) {
         dialog.addEventListener('click', (event) => {
@@ -1102,7 +1089,6 @@
       }
     }
 
-    // Photo lightbox
     const lightbox = document.getElementById('lightbox');
     const lbImg = document.getElementById('lb-img');
     const lbCaption = document.getElementById('lb-caption');
@@ -1119,7 +1105,6 @@
 
     document.getElementById('lb-close').addEventListener('click', () => lightbox.close());
 
-    // Chapters drawer
     const tocDialog = document.getElementById('toc-dialog');
     attachLightDismissFallback(tocDialog);
     document.getElementById('open-toc').addEventListener('click', () => tocDialog.showModal());
