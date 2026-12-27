@@ -695,6 +695,119 @@
     body { background: #faf7f1; }
     .chapter-paper { border: none; padding: 0; }
   }
+
+  /* Digitized Home Movies, CDs & Voice Memos Archive */
+  .media-archive {
+    background: var(--elevated);
+    border-top: 1px solid var(--border);
+    padding: 56px 20px 60px;
+  }
+  .media-archive .inner {
+    max-width: 1040px;
+    margin: 0 auto;
+  }
+  .media-archive .eyebrow {
+    text-align: center;
+    font-family: var(--font-ui);
+    font-size: 0.72rem;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  .media-archive h2 {
+    text-align: center;
+    font-family: var(--font-display);
+    font-size: clamp(1.7rem, 3.2vw, 2.3rem);
+    font-weight: 600;
+    margin: 0 0 10px;
+    color: var(--text);
+  }
+  .media-archive .lead {
+    text-align: center;
+    max-width: 660px;
+    margin: 0 auto 30px;
+    color: var(--muted);
+    font-size: 1rem;
+  }
+  .media-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+    gap: 14px;
+    margin-bottom: 24px;
+  }
+  .media-card {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 8px;
+    background: var(--bg);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 18px 20px;
+    text-decoration: none;
+    color: var(--text);
+    transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .media-card:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 18px rgba(31, 28, 24, 0.08);
+  }
+  .media-card .tag {
+    font-family: var(--font-ui);
+    font-size: 0.68rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--accent);
+    font-weight: 600;
+  }
+  .media-card .title {
+    font-family: var(--font-display);
+    font-size: 1.24rem;
+    font-weight: 600;
+    line-height: 1.28;
+    color: var(--text);
+  }
+  .media-card .meta {
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    color: var(--muted);
+  }
+  .media-card .cta {
+    font-family: var(--font-ui);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--slate);
+    margin-top: 4px;
+  }
+  .media-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 8px;
+  }
+  .media-btn {
+    display: inline-block;
+    font-family: var(--font-ui);
+    font-size: 0.82rem;
+    font-weight: 600;
+    padding: 10px 18px;
+    border-radius: 6px;
+    border: 1px solid var(--accent);
+    background: var(--accent);
+    color: #fffdf9;
+    text-decoration: none;
+  }
+  .media-btn.secondary {
+    background: transparent;
+    color: var(--slate);
+    border-color: var(--border);
+  }
+  .media-btn:hover { opacity: 0.9; }
+  @media print { .media-archive { display: none; } }
+
 </style>
 </head>
 <body>
@@ -832,6 +945,69 @@
     </div>
   </section>
 </main>
+
+
+<section class="media-archive" id="family-videos">
+  <div class="inner">
+    <div class="eyebrow">Companion Archive &bull; Digitized CDs, Film &amp; Audio</div>
+    <h2>Home Movies &amp; California Voice Memos</h2>
+    <p class="lead">The digitized 8mm/35mm family films from the saved CDs and discs (~26 GB total), plus Grandpa Bill&rsquo;s 10 voice recordings from Aliso Viejo in January&ndash;February 2023.</p>
+    <div class="media-grid">
+      <a class="media-card" href="https://drive.google.com/file/d/1pGG3fQYGhDIYEopF1lLNfiO1n_K3GixR/view" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Digitized Film &bull; Reel 1</div>
+          <div class="title">Bill Kincaid &mdash; Childhood</div>
+          <div class="meta">MP4 &bull; 7.7 GB &bull; Google Drive</div>
+        </div>
+        <div class="cta">Watch video &rarr;</div>
+      </a>
+      <a class="media-card" href="https://drive.google.com/file/d/1531tAh5mWankKSjhaX8RSR-ic7K9_cAi/view" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Digitized Film &bull; Reel 2</div>
+          <div class="title">Grandpa Bill Kincaid &mdash; Childhood</div>
+          <div class="meta">MP4 &bull; 7.7 GB &bull; Google Drive</div>
+        </div>
+        <div class="cta">Watch video &rarr;</div>
+      </a>
+      <a class="media-card" href="https://drive.google.com/file/d/1OmRC0boijfWrI13VboCGWaOFuy-_yrtC/view" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Digitized Film &bull; Reel 3</div>
+          <div class="title">Bill Kincaid</div>
+          <div class="meta">MP4 &bull; 2.1 GB &bull; Google Drive</div>
+        </div>
+        <div class="cta">Watch video &rarr;</div>
+      </a>
+      <a class="media-card" href="https://drive.google.com/file/d/1IyCc9qOs5eSpCrXGNSrtx9ao3fARlF4u/view" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Digitized 35mm Film &bull; Reel 4</div>
+          <div class="title">Bill, Shirley, Cheryl, Laura &amp; Ray</div>
+          <div class="meta">MP4 &bull; 7.7 GB &bull; Google Drive</div>
+        </div>
+        <div class="cta">Watch video &rarr;</div>
+      </a>
+      <a class="media-card" href="https://drive.google.com/file/d/1bRBpbHGJtQaq0EWTlIj0jen8lEEWtt8T/view" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Family Film</div>
+          <div class="title">Aunt Becky&rsquo;s Birthday</div>
+          <div class="meta">MP4 &bull; 754 MB &bull; Google Drive</div>
+        </div>
+        <div class="cta">Watch video &rarr;</div>
+      </a>
+      <a class="media-card" href="https://drive.google.com/drive/folders/1epn4tFplQg85eqUd0rO1HpzSFbIhP3Cn" target="_blank" rel="noopener">
+        <div>
+          <div class="tag">Audio &amp; Transcripts &bull; Jan&ndash;Feb 2023</div>
+          <div class="title">Grandpa&rsquo;s California Voice Memos</div>
+          <div class="meta">10 recordings &bull; ~5.8 hours + full text</div>
+        </div>
+        <div class="cta">Listen &amp; read &rarr;</div>
+      </a>
+    </div>
+    <div class="media-actions">
+      <a class="media-btn" href="https://drive.google.com/drive/folders/1hl3b8dk97KNMKHH4qi4YM00WhY8lizit" target="_blank" rel="noopener">Open Full Videos Folder (Google Drive)</a>
+      <a class="media-btn secondary" href="./Nice_Guys_Win_Heirloom_Book.pdf" target="_blank" rel="noopener">Download Printable PDF Book (2.1 MB)</a>
+    </div>
+  </div>
+</section>
 
 <footer class="site-footer">
   <strong>Nice Guys Win: The Life and 72-Year Love Story of William R. and Shirley Mae Kincaid</strong><br>
